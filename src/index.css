@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+
+/* Default (Light Mode) */
+body {
+  background-color: #ffffff;
+  color: #000000;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Example styling for buttons, cards, etc. */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+body.dark-mode button {
+  background-color: #333333;
+  color: #f0f0f0;
+}
